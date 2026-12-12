@@ -12,7 +12,7 @@ set(GLAD_FILES ${GLAD_DIR}/glad.h ${GLAD_DIR}/khrplatform.h ${GLAD_DIR}/glad.c)
 set(SHADERMAN_DIR ./lib/shaderman)
 set(SHADERMAN_FILES ${SHADERMAN_DIR}/shaderfile.h ${SHADERMAN_DIR}/shaderfile.cpp ${SHADERMAN_DIR}/shaderman.h ${SHADERMAN_DIR}/shaderman.cpp)
 
-add_executable(${app}  ${GLAD_FILES} ${SHADERMAN_FILES} ./src/main.cpp)
+add_executable(${app} ${GLAD_FILES} ${SHADERMAN_FILES} ./src/main.cpp)
 
 # library includes
 target_include_directories(${app} PRIVATE ${GLAD_DIR})
