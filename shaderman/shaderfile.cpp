@@ -30,7 +30,7 @@ GLchar* ShaderFile::readSourceCode(const char * fname)
 		return nullptr;
 	}
 
-	FILE* file_in = fopen(fname, "rb"); // open as readable binary file
+	FILE* file_in = fopen(fname, "rb");
 	
     assert(file_in != NULL);
 	if (file_in == NULL)
