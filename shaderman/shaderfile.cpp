@@ -3,7 +3,6 @@
 
 #include <assert.h>
 #include <stdio.h>
-#include <stdlib.h>
 
 ShaderFile::ShaderFile(const char* fname)
 	: shader(BAD_SHADER)
@@ -79,8 +78,6 @@ void ShaderFile::init()
 	if (!compiled)
 	{
 		glGetShaderInfoLog(shader, MAX_SHAD_ERROR_LOG, NULL, &shader_error_log);
-		
-		// just print it while we're here (avoid variable stack corruption issue)
 
 		error_log_index = 0;
 		printf("\n");
@@ -92,7 +89,7 @@ void ShaderFile::init()
 		shader = BAD_SHADER;
 	}
 
-	delete[] shader_source_code; // we don't need it anymore
+	delete[] shader_source_code;
 }
 
 ShaderFile::~ShaderFile()

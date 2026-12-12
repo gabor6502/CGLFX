@@ -17,7 +17,7 @@ protected:
 	const GLchar* error_log;
 	GLchar shader_error_log;
 
-	ShaderFile(const char* fname); // I want control over what is returned depending on file name
+	ShaderFile(const char* fname);
 
 	void logErrorToConsole(const GLchar * message) const;
 

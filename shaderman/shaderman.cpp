@@ -25,11 +25,11 @@ bool Shaderman::initShaders()
 		shad_file->init();
 		if (shad_file->hasErrors())
 		{
-			shad_file->printErrorLog(); // print errors and get out of here
+			shad_file->printErrorLog();
 			return false;
 		}
 		
-		glAttachShader(program, shad_file->getShaderProgram()); // add the individual shaders to the whole program
+		glAttachShader(program, shad_file->getShaderProgram());
 	}
 
 	// link whole program together and check
@@ -41,7 +41,6 @@ bool Shaderman::initShaders()
 		return false;
 	}
 
-	// clear list of shaders and delete them, they're all in the program now
 	while (!shaders.empty())
 	{
 		shad_file = shaders.back();

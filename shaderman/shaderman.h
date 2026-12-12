@@ -5,7 +5,8 @@
 
 class ShaderFile;
 
-class Shaderman // Shader manager
+// "Shader Manager"
+class Shaderman
 {
 private:
 	std::vector<ShaderFile *> shaders;
