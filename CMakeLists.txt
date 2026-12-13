@@ -19,6 +19,6 @@ target_include_directories(${app} PRIVATE ${GLAD_DIR})
 target_include_directories(${app} PRIVATE ${SHADERMAN_DIR})
 
 # GLFW Linking
-add_subdirectory(./lib/glfw-3.4/)
-target_include_directories(${app} PRIVATE ./lib/glfw-3.4/include/)
+add_subdirectory(./lib/glfw-3.5.1/)
+target_include_directories(${app} PRIVATE ./lib/glfw-3.5.1/include/)
 target_link_libraries(${app} glfw ${GLFW_LIBRARIES})
